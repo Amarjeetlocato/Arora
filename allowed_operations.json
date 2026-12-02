@@ -1,0 +1,20 @@
+{
+  "allow_file_operations": true,
+  "allow_shell_execution": true,
+  "allowed_commands_prefix": [
+    "git",
+    "python",
+    "pip",
+    "dir",
+    "echo",
+    "notepad",
+    "code",
+    "cls",
+    "start",
+    "cmd",
+    "powershell",
+    "ping",
+    "tasklist"
+  ],
+  "max_subprocess_timeout": 30
+}

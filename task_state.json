@@ -1,0 +1,27 @@
+{
+  "goal": "Open Chrome and play a YouTube song",
+  "created_at": "2026-12-01T23:32:40.649315",
+  "steps": [
+    {
+      "step_id": 1,
+      "action": "Step 1: Launch Chrome",
+      "status": "completed"
+    },
+    {
+      "step_id": 2,
+      "action": "Step 2: Navigate to YouTube",
+      "status": "completed"
+    },
+    {
+      "step_id": 3,
+      "action": "Step 3: Search for the song",
+      "status": "pending"
+    },
+    {
+      "step_id": 4,
+      "action": "Step 4: Play the song",
+      "status": "pending"
+    }
+  ],
+  "current_step": 3
+}
